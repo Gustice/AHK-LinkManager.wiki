@@ -1,5 +1,3 @@
-# Link manager
-
 When you hit setup in your tray context menu (see chapter above) the LinkManager GUI appears.  Here
 you can set up your link collection. The GUI is shown in the following picture, the control elements are 
 discussed below.  Please note that the operation is also possible with short cuts which can be displayed 
