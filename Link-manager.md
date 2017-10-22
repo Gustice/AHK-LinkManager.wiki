@@ -6,18 +6,14 @@ with Show Shortcuts.
 ![](https://github.com/Gustice/AHK-LinkManager/blob/master/Images/LinkManagerGUI.png)
 
 * Mode DropDown  In this drop down you can define which insert mode has to be applied on new elements. Three modes are possible: 
--  Prepend  ->  Inserts  new  element  before  a 
-selected element
--  Insert  ->  tries  to  insert  new  element  inside  a 
-selected element (this works only on sections)
--  Append  -> Inserts new element after  a selected 
-element
+1. Prepend  ->  Inserts  new  element  before  a selected element
+2.  Insert  ->  tries  to  insert  new  element  inside  a selected element (this works only on sections)
+3.  Append  -> Inserts new element after  a selected element
 The Mode is also illustrated in the picture below.
-* Add  Section / Entity / Separator  This buttons invoke additional GUI elements to define new 
-entries :
--  Section: Represents a submenu.
--  Entity: Represents an actual link.
--  Separator: Represents a separator.
+* Add  Section / Entity / Separator  This buttons invoke additional GUI elements to define new entries :
+1.  Section: Represents a submenu.
+2.  Entity: Represents an actual link.
+3.  Separator: Represents a separator.
 * Modify   Modifies selected element.
 * Remove  Deletes selected element.
 * Move Up/Down  Moves the selected element within its level up or down.
