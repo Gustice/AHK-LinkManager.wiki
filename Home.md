@@ -5,7 +5,7 @@ have just to  invoke  the  context menu  by pressing your shortcut  (which is  W
 button  by default)  and select the particular entry. This LinkManager  comes with a  GUI to edit  your links 
 and setup the context menu.
 
-Credits
+## Credits
 Special thanks to Robert Ryan. His Script  FavoritFolders.ahk  gave many initial ideas and inspirations for 
 this project (also some of the code was reused).
 
