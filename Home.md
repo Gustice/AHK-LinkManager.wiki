@@ -8,3 +8,6 @@ and setup the context menu.
 Credits
 Special thanks to Robert Ryan. His Script  FavoritFolders.ahk  gave many initial ideas and inspirations for 
 this project (also some of the code was reused).
+
+![](https://github.com/Gustice/AHK-LinkManager/blob/master/Images/LinkManagerGUI.png)
+![](https://github.com/Gustice/AHK-LinkManager/blob/master/Images/DefaultContextMenu.png)
