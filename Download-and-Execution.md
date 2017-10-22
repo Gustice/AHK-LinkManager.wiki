@@ -23,8 +23,10 @@ executes (fear not, it is the command line interface) and different types of doc
 
 Note,  that like in the case of the entry “WebSearch”  you can also place identical names to different 
 paths. As long as they are located in different submenu branches they can be discriminated. 
+
 But if you place two identical  named entries  (to different paths)  in one submenu,  both links will be 
 display as one entry. And if you select it, both links will be opened (this is a potential hack if you want 
 to open two path simultaneously with one entry).
+
 To ensure that this LinkManager is started automatically with system startup, you can place a link to 
 the exe in your startup-folder (just hit Win+R and type “shell:startup” then hit enter).
