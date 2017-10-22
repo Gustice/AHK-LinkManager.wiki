@@ -26,7 +26,7 @@ below, see also Autohotkey help for [keydefines](https://autohotkey.com/docs/Hot
 
 You should also double-check if your desired shortcut is already used by [Windows](https://support.microsoft.com/de-de/help/12445/windows-keyboard-shortcuts).
 
-https://github.com/Gustice/AHK-LinkManager/blob/master/Images/CustomizeShortcutGUI.png
+![](https://github.com/Gustice/AHK-LinkManager/blob/master/Images/CustomizeShortcutGUI.png)
 
 `[User_Config]`
 
